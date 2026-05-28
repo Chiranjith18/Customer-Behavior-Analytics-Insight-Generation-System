@@ -1,0 +1,4 @@
+.venv/
+venv/
+superstore.db
+__pycache__/
